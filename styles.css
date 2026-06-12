@@ -1,0 +1,79 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+
+.caixa-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa-topo {
+    background-color: rgb(121, 35, 201);
+    flex: 1;
+    flex-direction: column; /* Coloca uma div embaixo da outra */
+    gap: 20px;
+}
+
+.caixa-botoes {
+    background-color: rgb(121, 35, 201);
+    display: flex; /* Ativa o Flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: end; /* Centraliza verticalmente */
+    gap: 15px; /* Adiciona espaço entre os botões */
+}
+.logo_equilibrium {
+    justify-content: center;
+}
+
+.caixa-texto1 {
+    display: flex; /* Ativa o flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.caixa-texto2 {
+    display: flex; /* Ativa o flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.caixa-texto3 {
+    display: flex; /* Ativa o flexbox */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.caixa-textos {
+    gap: 50px;
+}
+
+.botao-catalogo {
+    width: 130px;         /* Largura do botão */
+    height: 30px;         /* Altura do botão */
+    font-size: 14px;      /* Tamanho do texto dentro do botão */
+    padding: 10px 20px;   /* Espaçamento interno */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.botao-contatos {
+    width: 130px;         /* Largura do botão */
+    height: 30px;         /* Altura do botão */
+    font-size: 14px;      /* Tamanho do texto dentro do botão */
+    padding: 10px 20px;   /* Espaçamento interno */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
